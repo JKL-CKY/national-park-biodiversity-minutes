@@ -1,0 +1,2 @@
+# national-park-biodiversity-minutes
+国家公园巡护员生物多样性监测会议足迹纪要全栈系统——前端展示红外相机点位与动物出现热图，后端处理巡护员汇报录音，librosa降低溪流声，Whisper转写物种种群评估，pyannote区分各保护站，spaCy提取物种拉丁名，OpenAI生成季度监测报告
